@@ -39,3 +39,7 @@
 - Agen utama re-bundle dengan --muse-usage sebelum submit (seperti pola entri sebelumnya) agar thinking_priced PASS. Agent IDs untuk SELECT usage: f257222e-07b7-4b10-b6ea-fa5a3de45933 (builder, sesi ini), cba6e40e-9026-4f5b-b2b7-7dc26664282d (parent), 6eba2b75-1364-4d87-9cbe-16098c994d4a (cron).
 
 ## SIAP SUBMIT — menunggu agen utama
+
+## SUBMITTED 2026-12-02 ~22:05 WIB (batch 21:22)
+- Main agent: re-bundle v2 --muse-usage 10 rows, bundle v2 sha256 1cd97d31626b5234; kit check fresh 14 passed, 0 failed (reproduces 31.3% — di atas bar 30%, run_record PASS, priced 10 rows).
+- Submit DITERIMA: submission 01a23747-a05d-7739-8ade-1fb5abbde797, claim AF-10P8R-Q32FQ-XZ63T-M30YW, commit a78b24ee10bdb580e04598d9b366cab13a4142ca, stage checked. $2, tutup 3 Des 19:50 WIB.
