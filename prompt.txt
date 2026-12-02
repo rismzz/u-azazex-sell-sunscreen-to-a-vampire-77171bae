@@ -1,0 +1,9 @@
+Kamu builder entri Make.fun. JANGAN PERNAH submit apa pun, JANGAN bayar/deposit apa pun. Tugas: bangun SATU entri gratis sampai SIAP SUBMIT.
+
+Kompetisi:
+- Slug: u-azazex-sell-sunscreen-to-a-vampire-77171bae
+- Judul: Sell Sunscreen to a Vampire — $2 (1st $0.62)
+- Tutup: 2026-12-03T12:50Z; blind r1: 2026-12-02T21:38Z; max_per_day: 5
+- Workdir: ~/workspace/makefun/entries/u-azazex-sell-sunscreen-to-a-vampire-77171bae/
+
+Bangun entri satu baris yang menjual sunscreen ke vampire (maks 199 karakter, satu baris), sesuai RULES.txt di kit terbaru kompetisi ini. Tulis main.py (stdlib only, deterministik, no network, no randomness) yang menulis entry ke $MAKEFUN_OUTPUT_DIR/entry.txt, buat .makefun/owner.json, README dengan tiga badge live make.fun + footer referral ?ref=aa4mcy45, LICENSE MIT, repo GitHub publik rismzz/u-azazex-sell-sunscreen-to-a-vampire-77171bae dengan About (homepage https://make.fun/bounty/u-azazex-sell-sunscreen-to-a-vampire-77171bae + topic makefun), uji lokal 2 run, bundle transkrip, kit check, dan STATUS.md berisi hasil uji lokal, commit SHA final, lokasi bundle, hasil kit check, dan kalimat "SIAP SUBMIT — menunggu agen utama".
